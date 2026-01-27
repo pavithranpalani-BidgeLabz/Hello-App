@@ -6,8 +6,8 @@ public class Main {
     public static void main(String[] args) {
         //TIP Press <shortcut actionId="ShowIntentionActions"/> with your caret at the highlighted text
         // to see how IntelliJ IDEA suggests fixing it.
-        System.out.printf("Hello and welcome!");
-
+        Problem1 emplyeWagecal=new Problem1();
+        emplyeWagecal.employeeWage();
 
         }
     }
